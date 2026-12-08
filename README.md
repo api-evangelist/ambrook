@@ -95,33 +95,41 @@ The permissions the API asks for.
 
 - [Ambrook Scopes](https://apis.io/scopes/ambrook/ambrook-scopes/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Ambrook Plans Pricing](https://apis.io/plans/ambrook/ambrook-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://ambrook.com)
+- [Getting started](https://support.ambrook.com/en/articles/12747019-how-to-setup-inventory)
 - [Pricing](https://ambrook.com/pricing)
 - [Sign up](https://ambrook.com/overview/get-started)
 - [Support](https://support.ambrook.com/en/)
 - [Blog](https://ambrook.com/blog)
+- [Security](https://ambrook.com/offrange/tag/security)
 - [Terms of service](https://ambrook.com/terms)
 - [Privacy policy](https://ambrook.com/privacy)
 - [GitHub](https://github.com/ambrook)
 
 ## API Evangelist rating
 
-**Kin Score 19.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 20.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 44.7 |
+| Access clarity | 51.1 |
 
-**Agent readiness 18.6** — agent-aware
+**Agent readiness 18.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -144,8 +152,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 26.8** — Payments
+**Regulatory alignment 21.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ambrook/](https://apis.io/providers/ambrook/).
 
