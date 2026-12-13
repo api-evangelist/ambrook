@@ -72,6 +72,10 @@ Ambrook is financial management software for farms, ranches, and the trades — 
 
 Everything profiled for Ambrook is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ambrook/](https://apis.io/providers/ambrook/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Ambrook API](https://apis.io/apis/ambrook/ambrook-api/) — Ambrook provides a financial management API for farms and related businesses, documented on their pricing and developer pages.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
